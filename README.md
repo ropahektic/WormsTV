@@ -18,7 +18,7 @@ cp .env.example .env   # edit .env — do not commit secrets
 | Area | Variables |
 |------|-----------|
 | OBS WS | `OBS_HOST`, `OBS_PORT`, `OBS_PASSWORD`, optional `OBS_CANVAS_UUID` |
-| OBS inputs | `OBS_INPUT_CONTEXT` (Text, required). `OBS_INPUT_MATCH`, `OBS_INPUT_RESULT`: omit or `-` to skip. `OBS_INPUT_BROWSER`: Browser source name or `-` |
+| OBS inputs | `OBS_INPUT_CONTEXT` — Text source name (default **`wormstv_context`**). `OBS_INPUT_MATCH`, `OBS_INPUT_RESULT`: omit or `-` to skip. `OBS_INPUT_BROWSER`: Browser source name or `-` |
 | W:A / replays | `WA_DIR` or `WA_EXE`, `REPLAYS_ROOT` |
 | Overlay HTTP | `OVERLAY_HTTP_PORT`, `OVERLAY_HTTP_BIND` (`127.0.0.1` vs `all`), `OVERLAY_HTTP_DISABLE` |
 | Selection | `SELECTION_RULE`, optional `SELECTION_MAX_SERIES` |
@@ -27,7 +27,7 @@ cp .env.example .env   # edit .env — do not commit secrets
 
 ## OBS
 
-Program scene: add a **Text** source whose name matches `OBS_INPUT_CONTEXT`.  
+Program scene: add a **Text** source whose name matches `OBS_INPUT_CONTEXT` (by default create or name it **`wormstv_context`**).  
 Default Browser source `wormstv_browser` is created/updated with overlay URL + CSS unless `OBS_INPUT_BROWSER=-`.  
 Use `npm run obs-ping` to list inputs and program scene items.
 
