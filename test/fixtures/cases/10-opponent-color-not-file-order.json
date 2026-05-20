@@ -1,0 +1,12 @@
+{
+  "id": "10-opponent-color-not-file-order",
+  "description": "Two roster lines only; if one side matches via slug scoring, opponent must be the other row (not irrelevant extra colours).",
+  "stem": "amy-zeus",
+  "raw": "Red: \"Amy\" as \"a\"\nYellow: \"Zeus\" as \"z\"\n",
+  "expected": {
+    "leftColor": "#FF5252",
+    "rightColor": "#FFEE58",
+    "leftText": "Amy",
+    "rightText": "Zeus"
+  }
+}

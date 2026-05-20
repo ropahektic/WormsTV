@@ -1,0 +1,12 @@
+{
+  "id": "06-mixed-loose-and-strict",
+  "description": "Pink uses loose `as \\\"…\\\"` only; Lt. Green uses strict quotes so the overlay name is the player token (`Righty`), not an unquoted middle worm name.",
+  "stem": "lefty-righty",
+  "raw": "Pink: long filler words here as \"Lefty\"\nLt. Green: \"Righty\" as \"TeamB\"\n",
+  "expected": {
+    "leftColor": "#EA80FC",
+    "rightColor": "#69F0AE",
+    "leftText": "Lefty",
+    "rightText": "Righty"
+  }
+}

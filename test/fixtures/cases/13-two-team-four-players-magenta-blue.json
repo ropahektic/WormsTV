@@ -1,0 +1,22 @@
+{
+  "id": "13-two-team-four-players-magenta-blue",
+  "description": "duplicate colour headers = two worms per team;  V.S.  between teams; per-name purple/blue",
+  "stem": "squadwar-round1",
+  "raw": "Magenta: \"sCa`Cueshark\"    as \"Zippyheads\"\nMagenta: \"sCa`dark\"        as \"squarepants\" [Host]\nBlue:    \"sCa`Wiz\"         as \"team in orange\"\nBlue:    \"NogardDerNaerok\" as \".:2åðíø|+ëåð:.\" [Local Player]\n",
+  "expected": {
+    "leftColor": "#EA80FC",
+    "rightColor": "#448AFF",
+    "leftText": "sCa Cueshark & sCa dark",
+    "rightText": "sCa Wiz & NogardDerNaerok",
+    "matchLine": "Round 1 sCa Cueshark & sCa dark  V.S.  sCa Wiz & NogardDerNaerok",
+    "segments": [
+      { "text": "sCa Cueshark", "color": "#EA80FC" },
+      { "text": " & " },
+      { "text": "sCa dark", "color": "#EA80FC" },
+      { "text": "  V.S.  " },
+      { "text": "sCa Wiz", "color": "#448AFF" },
+      { "text": " & " },
+      { "text": "NogardDerNaerok", "color": "#448AFF" }
+    ]
+  }
+}

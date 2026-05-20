@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.log
+# Local replay library — use REPLAYS_ROOT in .env (not tracked)
+Replays/

@@ -1,0 +1,18 @@
+/*
+  WormsTV Browser overlay — optional tweaks (font weight, spacing).
+
+  Page URL (Browser source): http://127.0.0.1:8795/
+  Load this CSS by URL in OBS (instead of pasting): http://127.0.0.1:8795/obs-custom.css
+  (Requires npm start / overlay server on port 8795.)
+
+  Do not hide the page: avoid display:none, visibility:hidden, or opacity:0 on
+  html, body, #root, #wrap, or #line (OBS will show a blank source).
+*/
+
+#line .nm {
+  font-weight: 800 !important;
+}
+
+.vs {
+  letter-spacing: 0.06em !important;
+}

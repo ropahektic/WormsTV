@@ -1,0 +1,12 @@
+{
+  "id": "04-chat-timestamp-prefix",
+  "description": "`stripLineForRoster` must strip `[hh:mm]` before parsing.",
+  "stem": "one-two",
+  "raw": "[23:59] Cyan: \"One\" as \"A\"\n[*] Red: \"Two\" as \"B\"\n",
+  "expected": {
+    "leftColor": "#18FFFF",
+    "rightColor": "#FF5252",
+    "leftText": "One",
+    "rightText": "Two"
+  }
+}

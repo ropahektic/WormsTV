@@ -1,0 +1,12 @@
+{
+  "id": "02-two-lines-crazy-nino",
+  "description": "1v1: exactly two roster lines; slug matches each player to the right colour.",
+  "stem": "matchday1-crazy-nino-round2",
+  "raw": "Purple: \"Crazy\" as \"C\"\nGreen: \"Nino\" as \"N\"\n",
+  "expected": {
+    "leftColor": "#EA80FC",
+    "rightColor": "#69F0AE",
+    "leftText": "Crazy",
+    "rightText": "Nino"
+  }
+}

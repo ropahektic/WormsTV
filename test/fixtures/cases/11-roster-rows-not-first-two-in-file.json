@@ -1,0 +1,12 @@
+{
+  "id": "11-roster-rows-not-first-two-in-file",
+  "description": "Extra colour lines before the duel: first distinct headers in file can be Red then Blue, but players match Red and Cyan rows that appear later.",
+  "stem": "matchday1-guaton-dub-c-round1",
+  "raw": "[chat] filler\nRed: \"Guaton\" as \"G\"\nBlue: \"Spectator\" as \"S\"\nCyan: \"DubC\" as \"D\"\n",
+  "expected": {
+    "leftColor": "#FF5252",
+    "rightColor": "#18FFFF",
+    "leftText": "Guaton",
+    "rightText": "DubC"
+  }
+}

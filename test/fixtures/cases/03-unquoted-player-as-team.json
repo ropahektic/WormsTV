@@ -1,0 +1,12 @@
+{
+  "id": "03-unquoted-player-as-team",
+  "description": "Unquoted worm name before `as \\\"team\\\"` (ROSTER_UNQUOTED_PLAYER_AS_TEAM).",
+  "stem": "alpha-omega",
+  "raw": "Blue: worm_alpha as \"Alpha Squad\"\nMagenta: worm_omega as \"Omega\"\n",
+  "expected": {
+    "leftColor": "#448AFF",
+    "rightColor": "#EA80FC",
+    "leftText": "worm_alpha",
+    "rightText": "worm_omega"
+  }
+}

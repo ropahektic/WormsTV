@@ -1,0 +1,12 @@
+{
+  "id": "08-utf8-bom-and-curly-quotes",
+  "description": "BOM + curly double quotes normalize to ASCII so strict roster regex matches.",
+  "stem": "pat-quinn",
+  "raw": "\uFEFFOrange: \u201cPat\u201d as \u201cP\u201d\nCyan: \u201cQuinn\u201d as \u201cQ\u201d\n",
+  "expected": {
+    "leftColor": "#FFAB40",
+    "rightColor": "#18FFFF",
+    "leftText": "Pat",
+    "rightText": "Quinn"
+  }
+}

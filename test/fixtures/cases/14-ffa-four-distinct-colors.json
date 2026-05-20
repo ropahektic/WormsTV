@@ -1,0 +1,22 @@
+{
+  "id": "14-ffa-four-distinct-colors",
+  "description": "four roster colours, one player each → Name vs Name vs Name vs Name (segment colours)",
+  "stem": "ffa-cup-round2",
+  "raw": "Red: \"alpha\" as \"A\"\nGreen: \"bravo\" as \"B\"\nYellow: \"charlie\" as \"C\"\nCyan: \"delta\" as \"D\"\n",
+  "expected": {
+    "leftColor": "#FF5252",
+    "rightColor": "#69F0AE",
+    "leftText": "alpha",
+    "rightText": "bravo",
+    "matchLine": "Round 2 alpha vs bravo vs charlie vs delta",
+    "segments": [
+      { "text": "alpha", "color": "#FF5252" },
+      { "text": " vs " },
+      { "text": "bravo", "color": "#69F0AE" },
+      { "text": " vs " },
+      { "text": "charlie", "color": "#FFEE58" },
+      { "text": " vs " },
+      { "text": "delta", "color": "#18FFFF" }
+    ]
+  }
+}

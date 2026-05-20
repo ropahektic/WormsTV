@@ -1,0 +1,28 @@
+{
+  "name": "wormstv-director",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Queue W:A replays, export logs via /getlog, update OBS text sources over WebSocket",
+  "scripts": {
+    "start": "node src/cli.js play-selection",
+    "test": "node --test ./test/color-inference.test.js ./test/wa-expected-log-paths.test.js ./test/replay-path-context.test.js ./test/universal-folders.test.js ./test/chat-public-queue.test.js ./test/vote-majority.test.js ./test/personals-upload-catalogue.test.js ./test/personals-filename.test.js",
+    "scan": "node src/cli.js scan",
+    "preview-log": "node src/cli.js preview-log",
+    "play-one": "node src/cli.js play-one",
+    "play-queue": "node src/cli.js play-queue",
+    "play-selection": "node src/cli.js play-selection",
+    "selection-rules": "node src/cli.js selection-rules",
+    "obs-ping": "node src/cli.js obs-ping",
+    "overlay": "node src/cli.js overlay"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "dotenv": "^16.4.5",
+    "obs-websocket-js": "^5.0.6",
+    "tmi.js": "^1.8.5"
+  }
+}

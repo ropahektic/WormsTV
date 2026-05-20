@@ -1,0 +1,16 @@
+# Example Cloudflare Tunnel ingress for WormsTV overlay + upload API.
+# Replace <YOUR_TUNNEL_UUID> and hostname after creating a tunnel in Cloudflare Zero Trust.
+#
+# Route your DNS (e.g. wormstv-api.example.com) as a CNAME to the tunnel hostname shown in the dashboard.
+#
+# cloudflared tunnel --config path/to/this-file.yml run <tunnel-name>
+
+# tunnel: <YOUR_TUNNEL_UUID>
+# credentials-file: C:\Users\Me\.cloudflared\UUID.json
+
+ingress:
+  - hostname: wormstv-api.example.com
+    service: http://127.0.0.1:8795
+    originRequest:
+      noTLSVerify: true
+  - service: http_status:404
