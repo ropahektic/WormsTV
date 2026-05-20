@@ -4,6 +4,8 @@ Node.js CLI: index `REPLAYS_ROOT`, run `WA.exe /getlog` → `parseReplayLog`, pu
 
 **Requirements:** Node **≥ 18**, Worms Armageddon (`WA.exe`, `/play`, `/getlog`), OBS with **WebSocket** server enabled.
 
+`.WAgame` replay files and the `Replays/` tree are **gitignored** — point `REPLAYS_ROOT` at your local library.
+
 ## Setup
 
 ```bash

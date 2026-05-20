@@ -1,5 +1,9 @@
 node_modules/
 .env
 *.log
-# Local replay library — use REPLAYS_ROOT in .env (not tracked)
+# Replay binaries — do not publish (configure REPLAYS_ROOT locally).
+*.WAgame
+*.wagame
+*.WAGame
+# Entire replay tree optional ignore (often same as *.WAgame only).
 Replays/
